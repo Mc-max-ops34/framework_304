@@ -1,0 +1,30 @@
+.tablero {
+    position: relative;
+    width: 400px;
+    height: 400px;
+    border: 2px solid black;
+}
+.blancas {
+    position: absolute;
+    border: 25px solid white;
+}
+.negras {
+    position: absolute;
+    border: 25px solid black;
+}
+.f1 { top: 0px; }
+.f2 { top: 50px; }
+.f3 { top: 100px; }
+.f4 { top: 150px; }
+.f5 { top: 200px; }
+.f6 { top: 250px; }
+.f7 { top: 300px; }
+.f8 { top: 350px; }
+.c1 { left: 0px; }
+.c2 { left: 50px; }
+.c3 { left: 100px; }
+.c4 { left: 150px; }
+.c5 { left: 200px; }
+.c6 { left: 250px; }
+.c7 { left: 300px; }
+.c8 { left: 350px; }
